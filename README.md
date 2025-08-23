@@ -47,9 +47,10 @@ Enabled Programmatic Access (Access Keys).
 ### Attached JSON Policy
 
 View policy file:
- ~/cloudlaunch/policies/iam-cloudlaunch-user.json
-~/cloudlaunch/policies/iam-vpc-readonly.json
-~/cloudlaunch/policies/s3-site-bucket-policy.json
+ ~/cloudlaunch/policies/cloudlaunch-user.json,
+~/cloudlaunch/policies/AmazonVPCReadOnly.json,
+~/cloudlaunch/policies/s3-site-bucket-policy.json,
+~/cloudlaunch/policies/IAMUserChangePassword.json
 
 S3 Static Site URL:
 (https://cloudlaunch-site-bucket-1.s3.eu-west-1.amazonaws.com/index.html)
@@ -111,8 +112,8 @@ S3 Static Site URL:
 
 ### IAM Permissions for VPC
 
-employed the iam-vpc-readonly.json policy to ensure cloudlaunch-user has read-only access to:
-  --VPC
-  --Subnets
-  --Route tables
+employed the AmazonVPCReadOnly.json policy to ensure cloudlaunch-user has read-only access to:
+  --VPC,
+  --Subnets,
+  --Route tables,
   --Security groups
